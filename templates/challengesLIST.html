@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6MQZ9V25LT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6MQZ9V25LT');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Challenge Platform</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styless.css') }}">
+
+</head>
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <header>
+    <div class="logo-bar">
+      <div class="logo-icon">🏋️</div>
+      <div class="logo-text">FIT CHALLENGE</div>
+    </div>
+    <h1>Pick Your <span>Challenge</span></h1>
+    <p>Every challenge is designed for a different level. Start anytime — just start!</p>
+  </header>
+
+  <!-- Stats -->
+  <div class="stats-bar">
+    <div class="stat">
+      <div class="stat-num">8</div>
+      <div class="stat-label">Challenge Types</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">+2K</div>
+      <div class="stat-label">Active Members</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">30</div>
+      <div class="stat-label">Max Days</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">∞</div>
+      <div class="stat-label">Motivation</div>
+    </div>
+  </div>
+
+  <div class="section-label">— All Available Challenges —</div>
+
+  <!-- Filters -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="beginner">Beginner</button>
+    <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+    <button class="filter-btn" data-filter="advanced">Advanced</button>
+    <button class="filter-btn" data-filter="cardio">Cardio</button>
+    <button class="filter-btn" data-filter="strength">Strength</button>
+    <button class="filter-btn" data-filter="flexibility">Flexibility</button>
+  </div>
+
+  <!-- Cards Grid -->
+  <div class="grid">
+
+    <!-- Walking -->
+    <div class="card" data-tags="beginner cardio" style="--card-color:linear-gradient(90deg,#f97316,#fb923c);--card-glow:rgba(249,115,22,0.08);--card-accent:#f97316;--icon-bg:rgba(249,115,22,0.12);--tag-bg:rgba(249,115,22,0.1);--tag-color:#fb923c;--tag-border:rgba(249,115,22,0.2)">
+      <div class="card-bar"></div>
+      <div class="badge badge-popular">🔥 Most Popular</div>
+      <div class="card-top">
+        <div class="card-icon">🚶</div>
+        <div class="card-title-block">
+          <div class="card-title">Walking Challenge</div>
+          <div class="card-sub">BEGINNER · DAILY</div>
+        </div>
+      </div>
+      <div class="card-desc">Walk 10,000 steps every day for 30 days. Improves heart health and burns fat gradually.</div>
+      <div class="card-tags">
+        <span class="tag">Cardio</span>
+        <span class="tag">Fat Burn</span>
+        <span class="tag">Daily</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div>
+          <span class="diff-label">Beginner</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">30</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('Walking Challenge','🚶','Cardio','Beginner',30)">Start Challenge →</button>
+    </div>
+
+    <!-- Cardio -->
+    <div class="card" data-tags="intermediate cardio" style="--card-color:linear-gradient(90deg,#ef4444,#f97316);--card-glow:rgba(239,68,68,0.08);--card-accent:#ef4444;--icon-bg:rgba(239,68,68,0.12);--tag-bg:rgba(239,68,68,0.1);--tag-color:#f87171;--tag-border:rgba(239,68,68,0.2)">
+      <div class="card-bar"></div>
+      <div class="card-top">
+        <div class="card-icon">🏃</div>
+        <div class="card-title-block">
+          <div class="card-title">Cardio Challenge</div>
+          <div class="card-sub">INTERMEDIATE · AEROBIC</div>
+        </div>
+      </div>
+      <div class="card-desc">20–45 min of running, jumping, and aerobic drills daily. Boosts heart rate and endurance.</div>
+      <div class="card-tags">
+        <span class="tag">Aerobic</span>
+        <span class="tag">Endurance</span>
+        <span class="tag">Fat Burn</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div>
+          <span class="diff-label">Intermediate</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">21</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('Cardio Challenge','🏃','Cardio','Intermediate',21)">Start Challenge →</button>
+    </div>
+
+    <!-- Strength -->
+    <div class="card" data-tags="advanced strength" style="--card-color:linear-gradient(90deg,#8b5cf6,#a78bfa);--card-glow:rgba(139,92,246,0.08);--card-accent:#8b5cf6;--icon-bg:rgba(139,92,246,0.12);--tag-bg:rgba(139,92,246,0.1);--tag-color:#a78bfa;--tag-border:rgba(139,92,246,0.2)">
+      <div class="card-bar"></div>
+      <div class="card-top">
+        <div class="card-icon">💪</div>
+        <div class="card-title-block">
+          <div class="card-title">Strength Challenge</div>
+          <div class="card-sub">ADVANCED · RESISTANCE</div>
+        </div>
+      </div>
+      <div class="card-desc">Progressive resistance training — push-ups, squats, deadlifts. Build muscle and total-body power.</div>
+      <div class="card-tags">
+        <span class="tag">Resistance</span>
+        <span class="tag">Muscle</span>
+        <span class="tag">Power</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div>
+          <span class="diff-label">Advanced</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">30</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('Strength Challenge','💪','Strength','Advanced',30)">Start Challenge →</button>
+    </div>
+
+    <!-- Yoga -->
+    <div class="card" data-tags="beginner flexibility" style="--card-color:linear-gradient(90deg,#10b981,#34d399);--card-glow:rgba(16,185,129,0.08);--card-accent:#10b981;--icon-bg:rgba(16,185,129,0.12);--tag-bg:rgba(16,185,129,0.1);--tag-color:#34d399;--tag-border:rgba(16,185,129,0.2)">
+      <div class="card-bar"></div>
+      <div class="badge badge-new">✨ New</div>
+      <div class="card-top">
+        <div class="card-icon">🧘</div>
+        <div class="card-title-block">
+          <div class="card-title">Yoga Challenge</div>
+          <div class="card-sub">BEGINNER · FLEXIBILITY</div>
+        </div>
+      </div>
+      <div class="card-desc">Daily yoga sessions to improve flexibility, reduce stress, and build mind-body balance.</div>
+      <div class="card-tags">
+        <span class="tag">Flexibility</span>
+        <span class="tag">Relaxation</span>
+        <span class="tag">Balance</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div>
+          <span class="diff-label">Beginner</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">21</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('Yoga Challenge','🧘','Flexibility','Beginner',21)">Start Challenge →</button>
+    </div>
+
+    <!-- HIIT -->
+    <div class="card" data-tags="advanced cardio" style="--card-color:linear-gradient(90deg,#f59e0b,#fbbf24);--card-glow:rgba(245,158,11,0.08);--card-accent:#f59e0b;--icon-bg:rgba(245,158,11,0.12);--tag-bg:rgba(245,158,11,0.1);--tag-color:#fbbf24;--tag-border:rgba(245,158,11,0.2)">
+      <div class="card-bar"></div>
+      <div class="card-top">
+        <div class="card-icon">⚡</div>
+        <div class="card-title-block">
+          <div class="card-title">HIIT Challenge</div>
+          <div class="card-sub">ADVANCED · HIGH INTENSITY</div>
+        </div>
+      </div>
+      <div class="card-desc">30s max effort + 30s rest intervals. Burns more fat in less time and spikes metabolism for hours.</div>
+      <div class="card-tags">
+        <span class="tag">High Intensity</span>
+        <span class="tag">Fat Burn</span>
+        <span class="tag">Intervals</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div>
+          <span class="diff-label">Advanced</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">14</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('HIIT Challenge','⚡','Cardio','Advanced',14)">Start Challenge →</button>
+    </div>
+
+    <!-- Swimming -->
+    <div class="card" data-tags="intermediate cardio" style="--card-color:linear-gradient(90deg,#22d3ee,#38bdf8);--card-glow:rgba(34,211,238,0.08);--card-accent:#22d3ee;--icon-bg:rgba(34,211,238,0.12);--tag-bg:rgba(34,211,238,0.1);--tag-color:#38bdf8;--tag-border:rgba(34,211,238,0.2)">
+      <div class="card-bar"></div>
+      <div class="card-top">
+        <div class="card-icon">🏊</div>
+        <div class="card-title-block">
+          <div class="card-title">Swimming Challenge</div>
+          <div class="card-sub">INTERMEDIATE · FULL BODY</div>
+        </div>
+      </div>
+      <div class="card-desc">Swim from 500m up to 2km daily. Works every muscle group with minimal joint stress.</div>
+      <div class="card-tags">
+        <span class="tag">Full Body</span>
+        <span class="tag">Low Impact</span>
+        <span class="tag">Endurance</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div>
+          <span class="diff-label">Intermediate</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">30</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('Swimming Challenge','🏊','Cardio','Intermediate',30)">Start Challenge →</button>
+    </div>
+
+    <!-- Cycling -->
+    <div class="card" data-tags="intermediate cardio" style="--card-color:linear-gradient(90deg,#ec4899,#f472b6);--card-glow:rgba(236,72,153,0.08);--card-accent:#ec4899;--icon-bg:rgba(236,72,153,0.12);--tag-bg:rgba(236,72,153,0.1);--tag-color:#f472b6;--tag-border:rgba(236,72,153,0.2)">
+      <div class="card-bar"></div>
+      <div class="card-top">
+        <div class="card-icon">🚴</div>
+        <div class="card-title-block">
+          <div class="card-title">Cycling Challenge</div>
+          <div class="card-sub">INTERMEDIATE · AEROBIC</div>
+        </div>
+      </div>
+      <div class="card-desc">Ride from 5km to 30km daily with increasing distance. Strengthens legs and cardiovascular health.</div>
+      <div class="card-tags">
+        <span class="tag">Legs</span>
+        <span class="tag">Endurance</span>
+        <span class="tag">Aerobic</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div>
+          <span class="diff-label">Intermediate</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">21</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('Cycling Challenge','🚴','Cardio','Intermediate',21)">Start Challenge →</button>
+    </div>
+
+    <!-- Core -->
+    <div class="card" data-tags="intermediate strength" style="--card-color:linear-gradient(90deg,#64748b,#94a3b8);--card-glow:rgba(100,116,139,0.08);--card-accent:#94a3b8;--icon-bg:rgba(100,116,139,0.12);--tag-bg:rgba(100,116,139,0.1);--tag-color:#cbd5e1;--tag-border:rgba(100,116,139,0.2)">
+      <div class="card-bar"></div>
+      <div class="card-top">
+        <div class="card-icon">🔥</div>
+        <div class="card-title-block">
+          <div class="card-title">Core Challenge</div>
+          <div class="card-sub">INTERMEDIATE · STABILITY</div>
+        </div>
+      </div>
+      <div class="card-desc">Daily planks, crunches, and sit-ups to strengthen abs, back, and hips. Fixes posture and reduces back pain.</div>
+      <div class="card-tags">
+        <span class="tag">Abs</span>
+        <span class="tag">Posture</span>
+        <span class="tag">Stability</span>
+      </div>
+      <div class="card-footer">
+        <div class="difficulty">
+          <div class="diff-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div>
+          <span class="diff-label">Intermediate</span>
+        </div>
+        <div class="duration">⏱ <span class="duration-val">30</span> days</div>
+      </div>
+      <button class="start-btn" onclick="startChallenge('Core Challenge','🔥','Strength','Intermediate',30)">Start Challenge →</button>
+    </div>
+
+  </div><!-- /grid -->
+</div><!-- /container -->
+
+<script>
+  const btns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.card');
+
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      cards.forEach(card => {
+        const tags = card.dataset.tags || '';
+        card.style.display = (filter === 'all' || tags.includes(filter)) ? 'block' : 'none';
+      });
+    });
+  });
+</script>
+
+<script>
+  function startChallenge(name, icon, category, level, days) {
+    localStorage.setItem('selectedChallenge', JSON.stringify({
+      name,
+      icon,
+      category,
+      level,
+      days
+    }));
+
+    window.location.href = '/challengOUT';
+
+  }
+</script>
+
+</body>
+</html>
