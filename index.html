@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6MQZ9V25LT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6MQZ9V25LT');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Challenge | Group 1</title>
+    <!-- Link to the unified style file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <div class="logo-bar">
+                <div class="logo-icon">💪</div>
+                <div class="logo-text">FITNESS PRO</div>
+            </div>
+            <h1>Transform Your <span>Life</span></h1>
+            <p>Join the ultimate fitness challenge and push your limits with our community.</p>
+        </header>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-num">500+</div>
+                <div class="stat-label">MEMBERS</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">12</div>
+                <div class="stat-label">PROGRAMS</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">24/7</div>
+                <div class="stat-label">SUPPORT</div>
+            </div>
+        </div>
+
+        <div class="section-label">CHOOSE YOUR PATH</div>
+
+        <!-- Grid with 2 Cards: Challenges and Registration -->
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 900px; margin: 0 auto;">
+
+            <!-- Card 1: Fitness Challenges (Student 2 Task) -->
+            <div class="card" style="--card-color: linear-gradient(90deg, #22d3ee, #06b6d4);">
+                <div class="card-bar"></div>
+                <div class="card-top">
+                    <div class="card-icon">🏃‍♀️</div>
+                    <div class="card-title-block">
+                        <div class="card-title">Fitness Challenges</div>
+                        <div class="card-sub">EXPLORE WORKOUTS</div>
+                    </div>
+                </div>
+                <p class="card-desc">Discover our range of walking, running, and cardio challenges with full details and photos.</p>
+                <div class="card-footer">
+                    <!-- Links to challenges.html -->
+                    <a href="{{ url_for('challenges') }}" class="filter-btn active">VIEW CHALLENGES</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Registration (Student 3 Task) -->
+            <div class="card" style="--card-color: linear-gradient(90deg, #ff8c00, #ed8936);">
+                <div class="card-bar"></div>
+                <div class="card-top">
+                    <div class="card-icon">📝</div>
+                    <div class="card-title-block">
+                        <div class="card-title">Join Our Club</div>
+                        <div class="card-sub">REGISTER NOW</div>
+                    </div>
+                </div>
+                <p class="card-desc">Sign up today to join our fitness community and start your transformation journey with us.</p>
+                <div class="card-footer">
+                    <!-- Links to register.html -->
+                    <a href="{{ url_for('register') }}" class="filter-btn active">SIGN UP NOW</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Simple Footer -->
+        <footer style="margin-top: 50px; text-align: center; color: #666; font-size: 0.9rem;">
+            <p>&copy; 2026 Fitness Challenge Project</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
